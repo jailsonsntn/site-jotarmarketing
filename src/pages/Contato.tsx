@@ -118,15 +118,25 @@ const Contato = () => {
                 dedicada a entender meta comercial, público e contexto competitivo para montar a solução ideal.
               </p>
 
-              <div className="mt-6 overflow-hidden rounded-2xl border border-white/10">
+              <div className="mt-6 overflow-hidden rounded-2xl border border-white/10 bg-[#e8ece7]">
                 <iframe
                   title="Mapa de Praia Grande SP"
                   src="https://www.google.com/maps?q=Praia+Grande+SP&output=embed"
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  className="h-72 w-full border-0"
+                  className="h-72 min-h-72 w-full border-0 bg-[#e8ece7]"
                 />
               </div>
+              <p className="mt-3 text-sm">
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Praia+Grande+SP"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-[#d4a357] hover:underline"
+                >
+                  Abrir no Google Maps
+                </a>
+              </p>
 
               <div className="mt-6 rounded-2xl border border-white/10 bg-white/5 p-4 text-sm text-white/80">
                 <p className="font-semibold text-[#d4a357]">Horário de atendimento</p>

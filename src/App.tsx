@@ -1,6 +1,7 @@
 import { Suspense, lazy, useEffect } from "react";
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import Index from "./pages/Index";
+import WhatsAppFloat from "./components/WhatsAppFloat";
 const CityPage = lazy(() => import("./pages/CityPage"));
 const Orcamento = lazy(() => import("./pages/Orcamento"));
 const Sobre = lazy(() => import("./pages/Sobre"));
@@ -61,6 +62,7 @@ const ScrollToHash = () => {
 const App = () => (
   <BrowserRouter>
     <ScrollToHash />
+    <WhatsAppFloat />
     <Suspense fallback={<RouteFallback />}>
         <Routes>
           <Route path="/" element={<Index />} />
