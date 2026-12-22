@@ -91,12 +91,12 @@ export const CITY_PAGES: Record<string, CityPageContent> = {
     slug: "santos",
     cityName: "Santos",
     fullName: "Santos - SP",
-    title: "Criação de Sites em Santos | Jota R Web | SEO Local",
+    title: "Criação de Sites em Santos | JR Marketing",
     description:
       "Criação de sites em Santos com SEO local, performance e conversão para empresas que querem aparecer no Google e gerar mais contatos.",
     heading: "Criação de Sites em Santos com SEO Local",
     intro:
-      "Desenvolvemos sites estratégicos para empresas de Santos com foco em autoridade digital, visibilidade no Google e geração de oportunidades reais.",
+      "Santos mistura porto, comércio forte e serviços: quem procura criação de sites em Santos geralmente compara empresas do Gonzaga à Ponta da Praia antes de chamar no WhatsApp. Desenvolvemos sites para negócios santistas — do comércio de bairro a empresas ligadas à cadeia portuária e de serviços — com páginas por serviço, bairro atendido e contato direto, para transformar essa comparação em conversa.",
     seoFocus: ["criação de sites em Santos", "site profissional Santos", "SEO local Santos"],
     neighborhoods: ["Gonzaga", "Aparecida", "Ponta da Praia", "Embare", "Marapé"],
     faq: [
@@ -154,6 +154,16 @@ export const CITY_PAGES: Record<string, CityPageContent> = {
         question: "O site já vem otimizado para aparecer no Google (SEO técnico)?",
         answer:
           "Sim. Todo site é entregue com estrutura técnica de SEO: performance de carregamento, dados estruturados, meta tags e semântica orientada à intenção de busca local em Santos.",
+      },
+      {
+        question: "Vocês fazem site para empresas ligadas ao porto e à logística em Santos?",
+        answer:
+          "Sim. Para esse perfil, o site precisa apresentar serviços, área de atuação e canal de orçamento de forma objetiva, porque a avaliação costuma ser feita por quem compara fornecedores. Estruturamos páginas por serviço e contato direto no WhatsApp, sem promessa de posição no Google.",
+      },
+      {
+        question: "Como meu negócio aparece nas buscas por bairro em Santos?",
+        answer:
+          "Com páginas e textos que citam os bairros realmente atendidos — como Gonzaga, Aparecida, Ponta da Praia, Embaré e Marapé — ligados aos serviços prestados, além do Perfil da Empresa no Google atualizado. Isso ajuda o Google a entender onde você atua, sem garantir primeiro lugar.",
       },
       {
         question: "Como funciona o suporte após a entrega do site?",
@@ -246,8 +256,8 @@ export const CITY_PAGES: Record<string, CityPageContent> = {
       "Criação de sites em Cubatão para indústrias, comércio e serviços, com SEO técnico e desempenho de alto nível.",
     heading: "Criação de Sites em Cubatão com Estratégia Local",
     intro:
-      "Construímos sites para empresas de Cubatão com foco em credibilidade online e geração de oportunidades comerciais.",
-    seoFocus: ["criação de sites Cubatão", "site profissional Cubatão", "agência web Cubatão"],
+      "Em Cubatão, polo industrial e de logística da Baixada, muita venda é B2B: fornecedor, manutenção e serviço técnico são avaliados pela credibilidade antes do primeiro contato. Como agência de marketing em Cubatão, construímos sites institucionais que apresentam capacidade, áreas de atuação e canais de orçamento com clareza, sem esconder o essencial atrás de formulário longo.",
+    seoFocus: ["agência de marketing em Cubatão", "criação de sites Cubatão", "site profissional Cubatão"],
     neighborhoods: ["Centro", "Jardim Casqueiro", "Vila Nova", "Vila dos Pescadores", "Parque São Luís"],
     faq: [
       {
@@ -304,6 +314,16 @@ export const CITY_PAGES: Record<string, CityPageContent> = {
         question: "O site já vem otimizado para aparecer no Google (SEO técnico)?",
         answer:
           "Sim. Todo site é entregue com estrutura técnica de SEO: performance de carregamento, dados estruturados, meta tags e semântica orientada à intenção de busca local em Cubatão.",
+      },
+      {
+        question: "O que uma agência de marketing em Cubatão faz por uma empresa industrial?",
+        answer:
+          "Organiza a presença digital para gerar pedido de orçamento qualificado: site institucional claro, páginas por serviço, SEO local e Perfil da Empresa no Google consistente. Em Cubatão, onde muita relação é entre empresas, credibilidade e facilidade de contato pesam tanto quanto aparecer na busca.",
+      },
+      {
+        question: "Site ajuda fornecedor e prestador de serviço técnico em Cubatão?",
+        answer:
+          "Ajuda a ser encontrado e avaliado: quem procura manutenção, transporte ou serviço industrial confere capacidade, região atendida e telefone antes de ligar. Um site com essas informações visíveis reduz a fricção desse primeiro contato.",
       },
       {
         question: "Como funciona o suporte após a entrega do site?",
@@ -396,7 +416,7 @@ export const CITY_PAGES: Record<string, CityPageContent> = {
       "Criação de sites profissionais em Bertioga, com design moderno, SEO local e performance para gerar mais contatos e vendas.",
     heading: "Site Profissional em Bertioga com SEO Avançado",
     intro:
-      "Desenvolvemos sites para empresas de Bertioga, com estrutura estratégica para atrair clientes da região e fortalecer a marca.",
+      "Bertioga vive de turismo e de quem tem casa no litoral norte da Baixada: a busca por criação de sites em Bertioga costuma vir de hospedagem, restaurante, imobiliária e serviço que precisa ser encontrado na temporada e fora dela. Criamos sites que mostram localização, serviços e WhatsApp logo de cara, do Centro à Riviera de São Lourenço, para o visitante decidir sem precisar caçar informação.",
     seoFocus: ["criação de sites Bertioga", "site profissional Bertioga", "desenvolvimento web Bertioga"],
     neighborhoods: ["Centro", "Riviera de São Lourenço", "Indaiá", "Vista Linda", "Boracéia"],
     faq: [
@@ -454,6 +474,16 @@ export const CITY_PAGES: Record<string, CityPageContent> = {
         question: "O site já vem otimizado para aparecer no Google (SEO técnico)?",
         answer:
           "Sim. Todo site é entregue com estrutura técnica de SEO: performance de carregamento, dados estruturados, meta tags e semântica orientada à intenção de busca local em Bertioga.",
+      },
+      {
+        question: "Site ajuda negócio que depende da temporada em Bertioga?",
+        answer:
+          "Ajuda porque o visitante pesquisa antes de chegar: hospedagem, restaurante e serviço são escolhidos pelo celular, muitas vezes ainda na estrada. Site rápido, com localização, fotos e WhatsApp visível, facilita essa decisão na alta e na baixa temporada.",
+      },
+      {
+        question: "Vocês atendem negócios da Riviera de São Lourenço?",
+        answer:
+          "Sim, atendemos empresas da Riviera de São Lourenço, Centro, Indaiá, Vista Linda e Boracéia, com atendimento remoto a partir de Praia Grande. As páginas citam as regiões realmente atendidas para a busca local fazer sentido.",
       },
       {
         question: "Como funciona o suporte após a entrega do site?",

@@ -134,6 +134,17 @@ const Index = () => {
 
     let observer: IntersectionObserver | null = null;
     const sections = Array.from(document.querySelectorAll('[data-reveal]'));
+    // Conteúdo já visível aparece de imediato, sem depender do idle.
+    sections.forEach((section) => {
+      const rect = section.getBoundingClientRect();
+      if (rect.top < window.innerHeight && rect.bottom > 0) {
+        section.classList.add('reveal-visible');
+      }
+    });
+    if (typeof IntersectionObserver === 'undefined') {
+      sections.forEach((section) => section.classList.add('reveal-visible'));
+      return;
+    }
     const idleHandle = requestIdle(() => {
       observer = new IntersectionObserver(
         (entries) => {
@@ -350,7 +361,7 @@ const Index = () => {
       <main>
         <section id="inicio" className="relative overflow-hidden px-5 pb-10 pt-28 lg:px-8 lg:pb-14 lg:pt-44">
           <div className="mx-auto grid w-full max-w-7xl items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
-            <div data-reveal className="reveal space-y-8">
+            <div className="space-y-8">
               <span className="inline-flex items-center gap-2 rounded-full border border-[#1e2124]/15 bg-white/70 px-4 py-2 text-xs font-semibold uppercase tracking-[0.12em] text-[#1e2124]/80">
                 SEO técnico, design e implementação sob medida
               </span>
@@ -389,7 +400,7 @@ const Index = () => {
                 {[
                   ['+120', 'Projetos entregues'],
                   ['98%', 'Clientes satisfeitos'],
-                  ['< 2.0s', 'Tempo médio de carga'],
+                  ['Leve', 'Estrutura de carregamento'],
                 ].map(([value, label]) => (
                   <div key={label} className="glass-surface rounded-2xl px-4 py-4">
                     <p className="font-display text-2xl text-[#131518]">{value}</p>
@@ -399,7 +410,7 @@ const Index = () => {
               </div>
             </div>
 
-            <div data-reveal className="reveal reveal-delay-1">
+            <div>
               {isMobile ? (
                 <div className="relative overflow-hidden rounded-[2rem] border border-[#1e2124]/10 bg-[#121417] p-5 text-[#f2f3ed] shadow-[0_20px_50px_-34px_rgba(0,0,0,0.75)]">
                   <div className="mb-4 flex items-center justify-between border-b border-white/10 pb-3">
@@ -448,7 +459,7 @@ const Index = () => {
                     <div className="rounded-2xl bg-white/5 p-4">
                       <p className="text-xs uppercase tracking-wider text-[#d4a357]">Performance</p>
                       <p className="mt-1 text-sm text-white/80">
-                        Otimização para carregamento rápido e nota alta em Core Web Vitals.
+                        Otimização para carregamento rápido e boas práticas de performance.
                       </p>
                     </div>
                   </div>
