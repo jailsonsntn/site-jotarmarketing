@@ -24,11 +24,6 @@
       "permanent": true
     },
     {
-      "source": "/orcamento",
-      "destination": "https://wa.me/5513985994965",
-      "permanent": false
-    },
-    {
       "source": "/praiagrande/",
       "destination": "/praiagrande",
       "permanent": true
@@ -128,6 +123,13 @@
   "routes": [
     {
       "handle": "filesystem"
+    },
+    {
+      "src": "/orcamento/?",
+      "status": 307,
+      "headers": {
+        "Location": "https://wa.me/5513985994965"
+      }
     },
     {
       "src": "/.*",
