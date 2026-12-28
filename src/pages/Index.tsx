@@ -394,7 +394,7 @@ const Index = () => {
                   <ArrowUpRight className="ml-2 h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
                 </Button>
                 <Button asChild variant="outline" className="rounded-full border-[#1e2124]/20 bg-white/70 px-5 py-4 text-sm text-[#1e2124] hover:bg-white sm:px-7 sm:py-6 sm:text-base">
-                  <Link to="/orcamento">Ir para Orçamento</Link>
+                  <a href="https://wa.me/5513985994965" target="_blank" rel="noreferrer">Pedir orçamento no WhatsApp</a>
                 </Button>
                 <Button
                   variant="outline"

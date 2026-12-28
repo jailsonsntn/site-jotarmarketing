@@ -77,7 +77,7 @@ const Sobre = () => {
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Button asChild className="rounded-full bg-[#bf5b2c] text-white hover:bg-[#a84f25]">
-                  <Link to="/orcamento">Solicitar proposta personalizada</Link>
+                  <a href="https://wa.me/5513985994965" target="_blank" rel="noreferrer">Solicitar proposta no WhatsApp</a>
                 </Button>
                 <Button asChild variant="outline" className="rounded-full border-[#1e2124]/20 bg-white/70 text-[#1e2124]">
                   <Link to="/contato">Falar com a equipe</Link>

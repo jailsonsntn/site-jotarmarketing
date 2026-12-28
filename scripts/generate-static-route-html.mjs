@@ -77,17 +77,6 @@ const ROUTES = [
     ],
   },
   {
-    path: "/orcamento",
-    title: "Solicitar Orçamento de Site Profissional | JR Marketing",
-    description:
-      "Solicite um orçamento para criação de site com SEO técnico, performance e estratégia de conversão.",
-    heading: "Solicitar Orçamento para Site Profissional",
-    body: [
-      "Nesta página você encontra o formulário de briefing para receber uma proposta personalizada para seu projeto.",
-      "A análise inicial considera objetivos de negócio, escopo técnico, prazo e oportunidades de SEO local.",
-    ],
-  },
-  {
     path: "/sobre",
     title: "Sobre a JR Marketing | Criação de Sites em Praia Grande",
     description:
@@ -131,7 +120,7 @@ const ROUTES = [
 
 const LINK_SECTIONS = [
   '<h2>Links principais</h2>',
-  '<p><a href="/">Home</a> · <a href="/orcamento">Orçamento</a> · <a href="/blog">Blog</a> · <a href="/sobre">Sobre</a> · <a href="/contato">Contato</a></p>',
+  '<p><a href="/">Home</a> · <a href="/blog">Blog</a> · <a href="/sobre">Sobre</a> · <a href="/contato">Contato</a></p>',
   '<p><a href="/criacao-de-sites">Criação de Sites</a> · <a href="/landing-pages">Landing Pages</a> · <a href="/seo-local">SEO Local</a> · <a href="/geo-aeo">GEO e AEO</a></p>',
   '<p><a href="/praiagrande">Praia Grande</a> · <a href="/santos">Santos</a> · <a href="/saovicente">São Vicente</a> · <a href="/cubatao">Cubatão</a> · <a href="/guaruja">Guarujá</a> · <a href="/bertioga">Bertioga</a> · <a href="/mongagua">Mongaguá</a> · <a href="/itanhaem">Itanhaém</a> · <a href="/peruibe">Peruíbe</a></p>',
 ].join("\n");

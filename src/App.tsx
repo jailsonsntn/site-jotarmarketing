@@ -4,7 +4,6 @@ import Index from "./pages/Index";
 import WhatsAppFloat from "./components/WhatsAppFloat";
 const CityPage = lazy(() => import("./pages/CityPage"));
 const ServicePage = lazy(() => import("./pages/ServicePage"));
-const Orcamento = lazy(() => import("./pages/Orcamento"));
 const Sobre = lazy(() => import("./pages/Sobre"));
 const Contato = lazy(() => import("./pages/Contato"));
 const Blog = lazy(() => import("./pages/Blog"));
@@ -80,7 +79,6 @@ const App = () => (
           <Route path="/landing-pages" element={<ServicePage serviceKey="landing-pages" />} />
           <Route path="/seo-local" element={<ServicePage serviceKey="seo-local" />} />
           <Route path="/geo-aeo" element={<ServicePage serviceKey="geo-aeo" />} />
-          <Route path="/orcamento" element={<Orcamento />} />
           <Route path="/sobre" element={<Sobre />} />
           <Route path="/contato" element={<Contato />} />
           <Route path="/blog" element={<Blog />} />
