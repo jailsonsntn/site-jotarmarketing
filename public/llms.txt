@@ -1,37 +1,36 @@
-# Jota R Web
+# Jota R Marketing | Sites e SEO
 
-> Agência de desenvolvimento de sites premium com foco em performance, SEO técnico e conversão.
+> JR Marketing: criação de sites, landing pages, SEO local e GEO/AEO para negócios locais da Baixada Santista.
 
 ## Resumo
-- Nome: Jota R Web (Jota R Marketing)
-- Site: https://jotarmarketing.com.br/
-- Serviço principal: criação de sites profissionais para empresas
-- Especialidades: landing pages, SEO técnico, UX/UI, performance web
-- Local de atendimento: Brasil
-- Contato: falecom.jr.marketing@gmail.com | +55 13 98599-4965
+- Nome: Jota R Marketing | Sites e SEO (JR Marketing)
+- Site oficial (canônico): https://www.jotarmarketing.com.br/
+- Horário: atendimento online 24 horas
+- Cidades atendidas: Praia Grande, Santos, São Vicente, Cubatão, Guarujá, Bertioga, Mongaguá, Itanhaém e Peruíbe
+- Contato: falecom@jotarmarketing.com.br | +55 13 98599-4965
+
+## Serviços
+- Criação de Sites: https://www.jotarmarketing.com.br/criacao-de-sites
+- Landing Pages: https://www.jotarmarketing.com.br/landing-pages
+- SEO Local: https://www.jotarmarketing.com.br/seo-local
+- GEO e AEO: https://www.jotarmarketing.com.br/geo-aeo
+
+## Cidades
+- Praia Grande: https://www.jotarmarketing.com.br/praiagrande
+- Santos: https://www.jotarmarketing.com.br/santos
+- São Vicente: https://www.jotarmarketing.com.br/saovicente
+- Cubatão: https://www.jotarmarketing.com.br/cubatao
+- Guarujá: https://www.jotarmarketing.com.br/guaruja
+- Bertioga: https://www.jotarmarketing.com.br/bertioga
+- Mongaguá: https://www.jotarmarketing.com.br/mongagua
+- Itanhaém: https://www.jotarmarketing.com.br/itanhaem
+- Peruíbe: https://www.jotarmarketing.com.br/peruibe
 
 ## Páginas
-- Home: https://jotarmarketing.com.br/
-- Sitemap: https://jotarmarketing.com.br/sitemap.xml
-- Robots: https://jotarmarketing.com.br/robots.txt
-
-## Projetos Publicados
-- https://masterpiscinaslitoral.com.br/
-- https://www.acmconstrucaoereformas.com.br/
-- https://joaocolussiadvocacia.com.br/
-- https://www.correahousesmobiliados.com.br/
-- https://www.tvdecor.com.py/
-- https://construtorasantos.vercel.app/
-
-## Entidades e Termos Relevantes
-- criação de sites
-- desenvolvimento web
-- site institucional
-- landing page de conversão
-- SEO técnico
-- Core Web Vitals
-- otimização de conversão
-- UX/UI premium
+- Home: https://www.jotarmarketing.com.br/
+- Blog: https://www.jotarmarketing.com.br/blog
+- Sitemap: https://www.jotarmarketing.com.br/sitemap.xml
+- Robots: https://www.jotarmarketing.com.br/robots.txt
 
 ## Redes
 - Instagram: https://www.instagram.com/jotar.marketing/

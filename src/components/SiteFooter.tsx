@@ -6,9 +6,9 @@ const SiteFooter = () => {
       <div className="mx-auto w-full max-w-7xl">
         <div className="grid gap-6 md:grid-cols-[1.2fr_1fr_1fr]">
           <div>
-            <p className="font-display text-2xl text-[#131518]">Jota R Marketing</p>
+            <p className="font-display text-2xl text-[#131518]">Jota R Marketing | Sites e SEO</p>
             <p className="mt-2 text-sm leading-relaxed text-[#2f353b]/85">
-              Sede em Praia Grande - SP, com atendimento para todo o Brasil e clientes no exterior.
+              JR Marketing · Sede em Praia Grande - SP · Atendimento online 24 horas para Praia Grande, Santos, São Vicente, Cubatão, Guarujá, Bertioga, Mongaguá, Itanhaém e Peruíbe.
             </p>
           </div>
 
@@ -45,11 +45,11 @@ const SiteFooter = () => {
                   Criação de Sites em Santos
                 </Link>
               </li>
-              <li>
-                <Link to="/saovicente" className="hover:underline">
-                  Criação de Sites em São Vicente
-                </Link>
-              </li>
+              <li><Link to="/saovicente" className="hover:underline">Criação de Sites em São Vicente</Link></li>
+              <li><Link to="/criacao-de-sites" className="hover:underline">Criação de Sites</Link></li>
+              <li><Link to="/landing-pages" className="hover:underline">Landing Pages</Link></li>
+              <li><Link to="/seo-local" className="hover:underline">SEO Local</Link></li>
+              <li><Link to="/geo-aeo" className="hover:underline">GEO e AEO</Link></li>
             </ul>
           </nav>
 
@@ -75,17 +75,16 @@ const SiteFooter = () => {
                   Criação de Sites em Guarujá
                 </Link>
               </p>
-              <p>
-                <Link to="/bertioga" className="hover:underline">
-                  Criação de Sites em Bertioga
-                </Link>
-              </p>
+              <p><Link to="/bertioga" className="hover:underline">Criação de Sites em Bertioga</Link></p>
+              <p><Link to="/mongagua" className="hover:underline">Criação de Sites em Mongaguá</Link></p>
+              <p><Link to="/itanhaem" className="hover:underline">Criação de Sites em Itanhaém</Link></p>
+              <p><Link to="/peruibe" className="hover:underline">Criação de Sites em Peruíbe</Link></p>
             </div>
           </div>
         </div>
 
         <div className="mt-6 border-t border-[#1e2124]/10 pt-4 text-xs text-[#2f353b]/75 md:flex md:items-center md:justify-between">
-          <p>© {new Date().getFullYear()} Jota R Marketing. Todos os direitos reservados.</p>
+          <p>© {new Date().getFullYear()} Jota R Marketing | Sites e SEO (JR Marketing). Todos os direitos reservados.</p>
           <p>Criação de Sites Premium e SEO Técnico.</p>
         </div>
       </div>
