@@ -120,12 +120,20 @@ const ROUTES = [
       "Cada artigo foi planejado para responder dúvidas reais de empresas que precisam crescer no digital com consistência.",
     ],
   },
+  { path: "/mongagua", title: "Criação de Sites em Mongaguá | JR Marketing", description: "Criação de sites em Mongaguá com SEO local e WhatsApp.", heading: "Criação de Sites em Mongaguá com SEO Local", body: ["Sites para comércio e serviços de Mongaguá aparecerem na busca local.", "Atendimento online 24 horas nas 9 cidades da Baixada Santista: Praia Grande, Santos, São Vicente, Cubatão, Guarujá, Bertioga, Mongaguá, Itanhaém e Peruíbe."] },
+  { path: "/itanhaem", title: "Criação de Sites em Itanhaém | JR Marketing", description: "Criação de sites em Itanhaém com SEO local e WhatsApp.", heading: "Criação de Sites em Itanhaém com SEO Local", body: ["Sites para empresas de Itanhaém com páginas por serviço e contato direto.", "Atendimento online 24 horas nas 9 cidades da Baixada Santista: Praia Grande, Santos, São Vicente, Cubatão, Guarujá, Bertioga, Mongaguá, Itanhaém e Peruíbe."] },
+  { path: "/peruibe", title: "Criação de Sites em Peruíbe | JR Marketing", description: "Criação de sites em Peruíbe com SEO local e WhatsApp.", heading: "Criação de Sites em Peruíbe com SEO Local", body: ["Sites para negócios de Peruíbe com presença consistente no Google.", "Atendimento online 24 horas nas 9 cidades da Baixada Santista: Praia Grande, Santos, São Vicente, Cubatão, Guarujá, Bertioga, Mongaguá, Itanhaém e Peruíbe."] },
+  { path: "/criacao-de-sites", title: "Criação de Sites Profissionais | JR Marketing", description: "Sites profissionais com SEO técnico e páginas por serviço/cidade.", heading: "Criação de sites profissionais que geram contato", body: ["Uma página para cada serviço e cidade, dados consistentes e indexação.", "Atendimento online 24 horas nas 9 cidades da Baixada Santista: Praia Grande, Santos, São Vicente, Cubatão, Guarujá, Bertioga, Mongaguá, Itanhaém e Peruíbe."] },
+  { path: "/landing-pages", title: "Criação de Landing Pages | JR Marketing", description: "Landing pages de conversão com formulário curto e WhatsApp.", heading: "Landing pages que transformam clique em conversa", body: ["Uma oferta por página, prova e próximo passo explícito.", "Atendimento online 24 horas nas 9 cidades da Baixada Santista: Praia Grande, Santos, São Vicente, Cubatão, Guarujá, Bertioga, Mongaguá, Itanhaém e Peruíbe."] },
+  { path: "/seo-local", title: "SEO Local e Google Meu Negócio | JR Marketing", description: "SEO local na Baixada Santista: perfil, páginas por cidade e avaliações.", heading: "SEO local: ser encontrado perto de você", body: ["Nome, telefone, horário e cidades iguais em todo lugar.", "Atendimento online 24 horas nas 9 cidades da Baixada Santista: Praia Grande, Santos, São Vicente, Cubatão, Guarujá, Bertioga, Mongaguá, Itanhaém e Peruíbe."] },
+  { path: "/geo-aeo", title: "GEO e AEO | JR Marketing", description: "GEO/AEO para sua empresa ser citada na resposta da IA.", heading: "GEO e AEO: sua empresa na resposta da IA", body: ["Resposta direta, FAQ real, schema e dados verificáveis.", "Atendimento online 24 horas nas 9 cidades da Baixada Santista: Praia Grande, Santos, São Vicente, Cubatão, Guarujá, Bertioga, Mongaguá, Itanhaém e Peruíbe."] },
 ];
 
 const LINK_SECTIONS = [
   '<h2>Links principais</h2>',
   '<p><a href="/">Home</a> · <a href="/orcamento">Orçamento</a> · <a href="/blog">Blog</a> · <a href="/sobre">Sobre</a> · <a href="/contato">Contato</a></p>',
-  '<p><a href="/praiagrande">Praia Grande</a> · <a href="/santos">Santos</a> · <a href="/saovicente">São Vicente</a> · <a href="/cubatao">Cubatão</a> · <a href="/guaruja">Guarujá</a> · <a href="/bertioga">Bertioga</a></p>',
+  '<p><a href="/criacao-de-sites">Criação de Sites</a> · <a href="/landing-pages">Landing Pages</a> · <a href="/seo-local">SEO Local</a> · <a href="/geo-aeo">GEO e AEO</a></p>',
+  '<p><a href="/praiagrande">Praia Grande</a> · <a href="/santos">Santos</a> · <a href="/saovicente">São Vicente</a> · <a href="/cubatao">Cubatão</a> · <a href="/guaruja">Guarujá</a> · <a href="/bertioga">Bertioga</a> · <a href="/mongagua">Mongaguá</a> · <a href="/itanhaem">Itanhaém</a> · <a href="/peruibe">Peruíbe</a></p>',
 ].join("\n");
 
 function escapeHtml(value) {

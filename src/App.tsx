@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import Index from "./pages/Index";
 import WhatsAppFloat from "./components/WhatsAppFloat";
 const CityPage = lazy(() => import("./pages/CityPage"));
+const ServicePage = lazy(() => import("./pages/ServicePage"));
 const Orcamento = lazy(() => import("./pages/Orcamento"));
 const Sobre = lazy(() => import("./pages/Sobre"));
 const Contato = lazy(() => import("./pages/Contato"));
@@ -72,6 +73,13 @@ const App = () => (
           <Route path="/cubatao" element={<CityPage cityKey="cubatao" />} />
           <Route path="/guaruja" element={<CityPage cityKey="guaruja" />} />
           <Route path="/bertioga" element={<CityPage cityKey="bertioga" />} />
+          <Route path="/mongagua" element={<CityPage cityKey="mongagua" />} />
+          <Route path="/itanhaem" element={<CityPage cityKey="itanhaem" />} />
+          <Route path="/peruibe" element={<CityPage cityKey="peruibe" />} />
+          <Route path="/criacao-de-sites" element={<ServicePage serviceKey="criacao-de-sites" />} />
+          <Route path="/landing-pages" element={<ServicePage serviceKey="landing-pages" />} />
+          <Route path="/seo-local" element={<ServicePage serviceKey="seo-local" />} />
+          <Route path="/geo-aeo" element={<ServicePage serviceKey="geo-aeo" />} />
           <Route path="/orcamento" element={<Orcamento />} />
           <Route path="/sobre" element={<Sobre />} />
           <Route path="/contato" element={<Contato />} />

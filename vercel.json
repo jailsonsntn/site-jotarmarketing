@@ -13,6 +13,17 @@
       "permanent": true
     },
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "lp.jotarmarketing.com.br"
+        }
+      ],
+      "destination": "https://www.jotarmarketing.com.br/:path*",
+      "permanent": true
+    },
+    {
       "source": "/praiagrande/",
       "destination": "/praiagrande",
       "permanent": true
@@ -40,6 +51,41 @@
     {
       "source": "/bertioga/",
       "destination": "/bertioga",
+      "permanent": true
+    },
+    {
+      "source": "/mongagua/",
+      "destination": "/mongagua",
+      "permanent": true
+    },
+    {
+      "source": "/itanhaem/",
+      "destination": "/itanhaem",
+      "permanent": true
+    },
+    {
+      "source": "/peruibe/",
+      "destination": "/peruibe",
+      "permanent": true
+    },
+    {
+      "source": "/criacao-de-sites/",
+      "destination": "/criacao-de-sites",
+      "permanent": true
+    },
+    {
+      "source": "/landing-pages/",
+      "destination": "/landing-pages",
+      "permanent": true
+    },
+    {
+      "source": "/seo-local/",
+      "destination": "/seo-local",
+      "permanent": true
+    },
+    {
+      "source": "/geo-aeo/",
+      "destination": "/geo-aeo",
       "permanent": true
     }
   ],

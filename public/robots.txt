@@ -28,4 +28,13 @@ Allow: /
 User-agent: Twitterbot
 Allow: /
 
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
 Sitemap: https://www.jotarmarketing.com.br/sitemap.xml

@@ -229,11 +229,13 @@ const Index = () => {
   const services = [
     {
       title: 'Site Institucional Premium',
+      href: '/criacao-de-sites',
       description: 'Arquitetura clara, identidade forte e páginas que traduzem autoridade da sua marca.',
       icon: Layers3,
     },
     {
       title: 'Landing Pages de Conversão',
+      href: '/landing-pages',
       description: 'Copy orientada à ação, microinterações e estrutura otimizada para captação de leads.',
       icon: Rocket,
     },
@@ -249,7 +251,14 @@ const Index = () => {
     },
     {
       title: 'SEO Técnico de Base',
+      href: '/seo-local',
       description: 'Estrutura semântica, metadata e fundamentos técnicos para crescer no orgânico.',
+      icon: Sparkles,
+    },
+    {
+      title: 'GEO e AEO — Resposta da IA',
+      href: '/geo-aeo',
+      description: 'Conteúdo verificável e FAQ real para sua empresa ser citada nas respostas de IA.',
       icon: Sparkles,
     },
     {
@@ -533,10 +542,10 @@ const Index = () => {
                     <div className="mt-5">
                       <Button
                         variant="outline"
-                        onClick={() => scrollToSection('contato')}
+                        onClick={() => { if ((service as {href?:string}).href) window.location.href=(service as {href?:string}).href!; else scrollToSection('contato'); }}
                         className="rounded-full border-[#1e2124]/20 bg-white/70 px-5 text-[#1e2124] hover:bg-white"
                       >
-                        Solicitar análise gratuita agora
+                        Ver serviço
                       </Button>
                     </div>
                   </article>
