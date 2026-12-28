@@ -62,10 +62,10 @@ const NotFound = () => {
                 </Link>
               </Button>
               <Button asChild className="rounded-full bg-[#bf5b2c] px-7 text-white hover:bg-[#a84f25]">
-                <Link to="/orcamento">
+                <a href="https://wa.me/5513985994965" target="_blank" rel="noreferrer">
                   Solicitar análise gratuita agora
                   <ArrowUpRight className="ml-2 h-4 w-4" />
-                </Link>
+                </a>
               </Button>
               <Button
                 variant="outline"

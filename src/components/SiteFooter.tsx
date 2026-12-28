@@ -16,11 +16,6 @@ const SiteFooter = () => {
             <p className="font-semibold text-[#131518]">Páginas principais</p>
             <ul className="mt-2 space-y-1">
               <li>
-                <Link to="/orcamento" className="hover:underline">
-                  Orçamento
-                </Link>
-              </li>
-              <li>
                 <Link to="/sobre" className="hover:underline">
                   Sobre Nós
                 </Link>

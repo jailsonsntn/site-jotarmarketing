@@ -250,10 +250,10 @@ const BlogArticle = () => {
 
             <div className="mt-5 flex flex-wrap gap-3">
               <Button asChild className="rounded-full bg-[#bf5b2c] text-white hover:bg-[#a84f25]">
-                <Link to="/orcamento">
+                <a href="https://wa.me/5513985994965" target="_blank" rel="noreferrer">
                   {post.ctaText}
                   <ArrowUpRight className="ml-2 h-4 w-4" />
-                </Link>
+                </a>
               </Button>
               <Button
                 onClick={() =>
